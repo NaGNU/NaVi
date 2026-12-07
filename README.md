@@ -8,23 +8,23 @@ NaVi is a theoretical concept of a lightweight, fast, and minimalistic console t
 
 ## Philosophy
 
-Minimalism — No unnecessary features, only what you really need.
+ * Minimalism — No unnecessary features, only what you really need.
 
-Speed — Instant startup and responsive behavior.
+ * Speed — Instant startup and responsive behavior.
 
-Simplicity — Easy to learn, intuitive, and predictable.
+ * Simplicity — Easy to learn, intuitive, and predictable.
 
-Freedom — Fully open-source, built for the NaGNU ecosystem.
+ * Freedom — Fully open-source, built for the NaGNU ecosystem.
 
-Planned Architecture
+ * Planned Architecture
 
-Clean C codebase with POSIX compatibility.
+ * Clean C codebase with POSIX compatibility.
 
-Simple loop structure: input → processing → rendering.
+ * Simple loop structure: input → processing → rendering.
 
-Terminal-based rendering without external libraries.
+ * Terminal-based rendering without external libraries.
 
-Buffer management with undo history.
+ * Buffer management with undo history.
 
 ## Modes
 
@@ -38,6 +38,7 @@ Keybindings (Conceptual)
 
 Key
 
+```
 Action
 
 h / j / k / l
@@ -63,26 +64,27 @@ Quit
 :wq
 
 Save and quit
+```
 
-Core Features (Planned)
+* Core Features (Planned)
 
-Open file by argument or command.
+* Open file by argument or command.
 
-Save to file.
+* Save to file.
 
-Basic search functionality.
+* Basic search functionality.
 
-Undo last action.
+* Undo last action.
 
-Optional simple syntax highlighting.
+* Optional simple syntax highlighting.
 
-Configuration (Future Roadmap)
+* Configuration (Future Roadmap)
 
-Config file: ~/.navi.conf
+* Config file: ~/.navi.conf
 
-Custom keybindings.
+* Custom keybindings.
 
-Color scheme customization.
+* Color scheme customization.
 
 ## Project Status
 
